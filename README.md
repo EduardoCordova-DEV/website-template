@@ -1,4 +1,4 @@
-# 🎵 Simple Website Template
+# 🖼️ Simple Website Template
 
 > A modern, responsive Template for simple website with a Header, Main and Footer.  
 
